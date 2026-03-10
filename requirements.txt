@@ -1,0 +1,6 @@
+whisper
+streamlit
+transformers
+nltk
+pydub
+torch
